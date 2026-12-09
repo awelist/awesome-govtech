@@ -63,6 +63,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ID.me](https://www.id.me/) – Digital identity verification for government programs.
 - [MOSIP](https://www.mosip.io/) – Open-source modular digital identity platform.
 - [Verifiable Credentials](https://www.w3.org/TR/vc-data-model/) – W3C standard for decentralized digital identity.
+- [secuveri](https://secuveri.com/) – Identity and age verification API from Switzerland: ID document and NFC chip checks, liveness, face match, sanctions/PEP screening and Swiss E-ID (swiyu) over-18 checks.
 
 ## Data, Analytics & Open Data
 
