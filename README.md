@@ -87,6 +87,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OpenRegs](https://openregs.com/) – Open regulatory data and analysis platform.
 - [RegData](https://www.mercatus.org/regdata) – Quantitative dataset on regulatory restrictions.
 - [Compliance.ai](https://www.compliance.ai/) – AI-driven regulatory change management.
+- [Title2Triage](https://title2.prooflinesoftware.com/) – ADA Title II PDF accessibility auditor and DOJ 28 CFR §35.201(a) archive triage tool for municipalities and public universities.
 
 ## Procurement & Public Finance
 
