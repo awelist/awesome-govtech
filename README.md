@@ -79,6 +79,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [CitizenLab](https://www.citizenlab.co/) – Digital citizen engagement and consultation tools.
 - [Pol.is](https://pol.is/) – AI-powered civic engagement and opinion mapping.
 - [Bang the Table](https://www.bangthetable.com/) – Online community engagement platform.
+- [StillProblem](https://stillproblem.my.id/) – Open-source board of news-verified everyday problems by country, labelled Solved, Partially solved or Open gap, with mapped government, private and community services and an honest assessment of where AI could help.
 
 ## RegTech & Compliance
 
