@@ -95,7 +95,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bonfire](https://www.gobonfire.com/) – Public sector procurement management software.
 - [OpenGov Budgeting](https://opengov.com/products/budgeting-planning/) – Budgeting and planning tools for governments.
 - [USASpending](https://www.usaspending.gov/) – U.S. federal spending transparency platform.
-- [EU Public Tenders Feed (TED)](https://github.com/wiks-sq/eu-tenders-ted-feed) – Open-source Apify actor that returns new EU tender notices from the official TED API, filtered by CPV code, country and keyword.
+- [EU Public Tenders Feed (TED)](https://github.com/wiks-sq/eu-tenders-ted-feed) – Apify actor that returns new EU tender notices from the official TED API, filtered by CPV code, buyer country and keyword (pay per notice).
 
 
 ## Smart Cities & Urban Tech
