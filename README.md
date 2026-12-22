@@ -97,7 +97,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [USASpending](https://www.usaspending.gov/) – U.S. federal spending transparency platform.
 - [EU Public Tenders Feed (TED)](https://github.com/wiks-sq/eu-tenders-ted-feed) – Apify actor that returns new EU tender notices from the official TED API, filtered by CPV code, buyer country and keyword (pay per notice).
 
-
 ## Smart Cities & Urban Tech
 
 - [Smart Cities Council](https://smartcitiescouncil.com/) – Resources for smart city development.
