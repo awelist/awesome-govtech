@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Salesforce Government Cloud](https://www.salesforce.com/solutions/industries/government/) – CRM and case management for government agencies.
 - [OpenGov](https://opengov.com/) – Cloud software for budgeting, performance, and transparency.
 - [Tyler Technologies](https://www.tylertech.com/) – Integrated software solutions for local and state governments.
+- [TagBinder](https://tagbinder.com) – Prepares agendas, budgets and permits for screen readers, with a check report for every file.
 
 ## Service Delivery & Case Management
 
